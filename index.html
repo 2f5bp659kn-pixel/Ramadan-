@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مسابقة رمضان 6</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="welcome-screen" id="welcome">
+    <h1>🌙 مسابقة رمضان 6 🌙</h1>
+    <p>المعلمة: وفاء بني سلامة</p>
+    <p>الثالث أ</p>
+    <input type="text" id="student-name" placeholder="أدخل اسمك هنا ✏️">
+    <button id="start-btn">ابدأ المسابقة</button>
+</div>
+
+<div class="container" id="game" style="display:none;">
+    <h2 id="greeting"></h2>
+    <div id="board" class="board"></div>
+</div>
+
+<div class="container" id="quiz" style="display:none;">
+    <h2 id="question-text"></h2>
+    <div id="options"></div>
+</div>
+
+<div class="container" id="end-message" style="display:none;">
+    <h1 id="final-text"></h1>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
